@@ -1,0 +1,27 @@
+{
+  "name": "web-perf-monitor",
+  "private": true,
+  "version": "1.0.0",
+  "description": "基于 Web Performance API 的可视化性能监控面板",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @perf-monitor/dashboard",
+    "build": "npm run build -w @perf-monitor/sdk && npm run build -w @perf-monitor/dashboard",
+    "build:sdk": "npm run build -w @perf-monitor/sdk",
+    "build:dashboard": "npm run build -w @perf-monitor/dashboard",
+    "preview": "npm run preview -w @perf-monitor/dashboard",
+    "test:e2e": "node scripts/e2e-check.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.51.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "allowScripts": {
+    "esbuild@0.27.7": true,
+    "esbuild@0.25.12": true
+  }
+}
