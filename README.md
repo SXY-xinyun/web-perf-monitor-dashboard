@@ -1,6 +1,9 @@
-# 基于 Web Performance API 的可视化性能监控面板
+# Visual Performance Monitoring Dashboard based on Web Performance API
 
-采集 FP / FCP / LCP / CLS、带宽与资源瀑布，深色工业风仪表盘，IndexedDB 本地持久化与超阈值告警。可静态部署。
+基于 Web Performance API 的可视化性能监控面板。采集 FP / FCP / LCP / CLS、带宽与资源瀑布，深色工业风仪表盘，IndexedDB 本地持久化与超阈值告警。可静态部署。
+
+**Stack:** React + TanStack Query + Recharts + Tailwind CSS
+
 
 ## 技术栈
 

@@ -2,7 +2,7 @@
   "name": "web-perf-monitor",
   "private": true,
   "version": "1.0.0",
-  "description": "基于 Web Performance API 的可视化性能监控面板",
+  "description": "Visual Performance Monitoring Dashboard based on Web Performance API (React + TanStack Query + Recharts)",
   "workspaces": [
     "packages/*"
   ],
